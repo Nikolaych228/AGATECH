@@ -51,22 +51,22 @@ const contentSlides = [
   {
     title: 'Посты и визуалы',
     text: 'Дизайн публикаций, карусели и визуальные серии, которые формируют узнаваемый стиль бренда и удерживают внимание аудитории.',
-    image: '/assets/content-posts.svg',
+    image: `${import.meta.env.BASE_URL}assets/content-posts.svg`,
   },
   {
     title: 'Stories и Reels',
     text: 'Сценарии, съёмка и монтаж вертикальных видео и Stories — для регулярного контакта, охватов и вовлечения.',
-    image: '/assets/content-stories.svg',
+    image: `${import.meta.env.BASE_URL}assets/content-stories.svg`,
   },
   {
     title: 'Motion и анимация',
     text: 'Анимированная графика, motion-элементы и динамичные обложки, которые выделяют бренд в ленте.',
-    image: '/assets/content-motion.svg',
+    image: `${import.meta.env.BASE_URL}assets/content-motion.svg`,
   },
   {
     title: 'Видео и съёмки',
     text: 'Идея, организация съёмки, монтаж и адаптация роликов под площадки — от коротких форматов до имиджевого видео.',
-    image: '/assets/content-video.svg',
+    image: `${import.meta.env.BASE_URL}assets/content-video.svg`,
   },
 ];
 
