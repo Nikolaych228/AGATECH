@@ -3,6 +3,9 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Environment, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
 
+// Vite подставляет '/AGATECH/' при сборке для Pages и '/' в dev-режиме
+const MODEL_URL = `${import.meta.env.BASE_URL}models/agatech_smm_orbit.glb`;
+
 type OrbSceneProps = {
   /** 0 = original tilted model angle, 1 = horizontal ring angle. */
   scrollProgressRef?: MutableRefObject<number>;
@@ -20,7 +23,7 @@ function applyMaterial(object: THREE.Object3D, material: THREE.Material) {
 }
 
 function OrbitModel({ scrollProgressRef }: OrbSceneProps) {
-  const { scene } = useGLTF('/models/agatech_smm_orbit.glb');
+  const { scene } = useGLTF(MODEL_URL);
   const ringNormal = useMemo(() => new THREE.Vector3(0.50847, 0.73877, -0.44235).normalize(), []);
   const assembled = useMemo(() => {
     const source = scene.clone(true);
@@ -191,4 +194,4 @@ export default function OrbScene({ scrollProgressRef }: OrbSceneProps) {
   );
 }
 
-useGLTF.preload('/models/agatech_smm_orbit.glb');
+useGLTF.preload(MODEL_URL);
