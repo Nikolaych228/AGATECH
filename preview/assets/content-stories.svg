@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" fill="none">
+  <defs>
+    <linearGradient id="storyBody" x1="380" y1="80" x2="800" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#697B96"/><stop offset=".18" stop-color="#171E2D"/><stop offset=".8" stop-color="#050912"/><stop offset="1" stop-color="#596B89"/></linearGradient>
+    <linearGradient id="storyScreen" x1="450" y1="125" x2="735" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#0A2E83"/><stop offset=".5" stop-color="#0875FF"/><stop offset="1" stop-color="#7B43F2"/></linearGradient>
+    <linearGradient id="storyGlass" x1="480" y1="100" x2="710" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#9BD9FF" stop-opacity=".06"/><stop offset="1" stop-color="#B6A1FF" stop-opacity=".24"/></linearGradient>
+    <radialGradient id="storyOrb" cx="0" cy="0" r="1" gradientTransform="matrix(90 90 -90 90 300 230)" gradientUnits="userSpaceOnUse"><stop stop-color="#C3F7FF"/><stop offset=".38" stop-color="#1689FF"/><stop offset="1" stop-color="#7547FF"/></radialGradient>
+    <filter id="storyShadow" x="0" y="0" width="1200" height="820" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dy="24"/><feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.08 0 0 0 0 0.25 0 0 0 .38 0"/><feBlend in2="SourceGraphic" result="shadow"/><feComposite in="SourceGraphic" in2="shadow" operator="over"/></filter>
+  </defs>
+  <ellipse cx="610" cy="740" rx="250" ry="38" fill="#061B58" opacity=".28"/>
+  <path d="M170 610C250 440 280 290 435 190" stroke="#9FDFFF" stroke-width="3" stroke-dasharray="4 18" opacity=".7"/>
+  <path d="M830 165C990 280 1010 460 930 620" stroke="#A8A0FF" stroke-width="3" stroke-dasharray="4 18" opacity=".7"/>
+  <g filter="url(#storyShadow)" transform="rotate(10 600 410)">
+    <rect x="390" y="55" width="420" height="710" rx="66" fill="url(#storyBody)" stroke="#C7D6E8" stroke-width="7"/>
+    <rect x="411" y="77" width="378" height="666" rx="49" fill="#020711"/>
+    <rect x="426" y="96" width="348" height="626" rx="39" fill="url(#storyScreen)"/>
+    <rect x="426" y="96" width="348" height="626" rx="39" fill="url(#storyGlass)"/>
+    <path d="M426 510C500 415 540 350 610 380S720 470 774 330V722H426Z" fill="#C3F3FF" fill-opacity=".23"/>
+    <path d="M426 600C510 540 570 500 635 535S730 575 774 505V722H426Z" fill="#8B6BFF" fill-opacity=".4"/>
+    <rect x="540" y="104" width="130" height="26" rx="13" fill="#020711"/>
+    <circle cx="447" cy="157" r="14" fill="#fff" fill-opacity=".9"/>
+    <rect x="472" y="148" width="105" height="8" rx="4" fill="#fff" fill-opacity=".9"/>
+    <rect x="472" y="163" width="72" height="6" rx="3" fill="#D9E8FF" fill-opacity=".6"/>
+    <circle cx="600" cy="398" r="73" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M583 359L638 398L583 437V359Z" fill="#fff"/>
+    <rect x="452" y="626" width="290" height="10" rx="5" fill="#fff" fill-opacity=".86"/>
+    <rect x="452" y="647" width="225" height="7" rx="3.5" fill="#DCEBFF" fill-opacity=".6"/>
+    <rect x="452" y="678" width="74" height="23" rx="11.5" fill="#fff" fill-opacity=".24"/>
+    <rect x="538" y="678" width="74" height="23" rx="11.5" fill="#fff" fill-opacity=".24"/>
+    <rect x="624" y="678" width="74" height="23" rx="11.5" fill="#fff" fill-opacity=".24"/>
+  </g>
+  <g transform="translate(160 190)">
+    <circle cx="95" cy="95" r="76" fill="url(#storyOrb)" stroke="#D8F4FF" stroke-width="6"/>
+    <circle cx="95" cy="95" r="58" stroke="#fff" stroke-opacity=".72" stroke-width="7"/>
+    <circle cx="95" cy="95" r="42" stroke="#fff" stroke-opacity=".34" stroke-width="4"/>
+  </g>
+  <g transform="translate(875 480) rotate(-12)">
+    <rect x="0" y="0" width="170" height="118" rx="22" fill="#EAF4FF" fill-opacity=".68" stroke="#fff" stroke-opacity=".9" stroke-width="3"/>
+    <rect x="18" y="18" width="134" height="82" rx="15" fill="url(#storyScreen)"/>
+    <path d="M70 39L112 59L70 79V39Z" fill="#fff"/>
+  </g>
+  <circle cx="305" cy="600" r="18" fill="#8C5CFF" stroke="#EAF8FF" stroke-width="5"/>
+  <circle cx="945" cy="205" r="13" fill="#4CB8FF" stroke="#EAF8FF" stroke-width="4"/>
+</svg>

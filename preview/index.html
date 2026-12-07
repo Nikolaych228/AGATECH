@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f6f8" />
+  <meta name="description" content="SMM-стратегия, контент и продвижение в социальных сетях от AGATECH." />
+  <title>SMM — AGATECH</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .preview-service-icon { width:26px;height:26px;display:block;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round }
+    .preview-platform-icon { width:34px;height:34px;display:grid;place-items:center;font-weight:800;font-family:Arial,sans-serif;font-size:23px }
+    .content-info-card a svg,.button svg { width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round }
+    .hero-metric.metric-reach>svg:first-child,.hero-metric.metric-engagement>svg:first-child,.hero-metric.metric-leads>svg:first-child { width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round }
+    .service-card-icon-wrap { color:#1768f2 }
+    .preview-calc-network-icon { font-size:17px;font-weight:800;line-height:1 }
+    .preview-modal-note { color:#68717f;font-size:13px;line-height:1.45 }
+    .preview-service-cards-ready .service-card { opacity:1;transform:none }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="orbital-fixed" id="orbitalFixed" aria-hidden="true"><div id="orbCanvas" style="width:100%;height:100%"></div></div>
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="#top" class="brand-lockup" aria-label="AGATECH — на главную">
+          <span class="brand-logo"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(-45 12 12)"/></svg><b>AGATECH</b></span>
+          <span class="brand-divider"></span><span class="brand-caption">Создаем и улучшаем<br>цифровые продукты</span>
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Основная навигация"><a href="/about">О НАС</a><a href="/cases">КЕЙСЫ</a><a href="#services">УСЛУГИ</a><a href="/blog">БЛОГ</a><a href="/contacts">КОНТАКТЫ</a></nav>
+        <div class="header-actions"><a class="header-icon" href="mailto:support@agatech.ru" aria-label="Написать на e-mail">✉</a><a class="header-icon" href="/contacts" aria-label="Позвонить">☎</a><a href="#calculator" class="new-client-link">Я НОВЫЙ КЛИЕНТ</a></div>
+        <button class="mobile-menu-toggle" id="mobileMenu" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="top"><canvas class="network-background" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <h1>SMM, который<br>работает на <span class="gradient-text">рост</span></h1>
+          <p>Стратегия, контент и продвижение в соцсетях, которые приводят аудиторию, заявки и продажи.</p>
+          <div class="hero-actions"><a href="#calculator" class="button button-primary">Обсудить SMM <svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a><a href="#services" class="button button-outline">Наши услуги</a></div>
+        </div>
+        <div class="hero-metrics" aria-label="Ключевые показатели SMM">
+          <article class="hero-metric metric-engagement"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 20v-1.5a4 4 0 0 0-3-3.87M16 2.13a4 4 0 0 1 0 7.75"/></svg><div><strong>Вовлечённость</strong><span>+3,6×</span></div></article>
+          <article class="hero-metric metric-leads"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="m17 17 5 5"/></svg><div><strong>Заявки из соцсетей</strong><span>+58%</span></div><span class="metric-bars"><i></i><i></i><i></i><i></i></span></article>
+        </div>
+      </section>
+
+      <section class="services-section" id="services" aria-labelledby="services-title"><canvas class="network-background" aria-hidden="true"></canvas>
+        <div class="services-layout">
+          <div class="services-copy"><h2 id="services-title">SMM-услуги под задачи <span class="gradient-text">бизнеса</span></h2><p>Комплексное продвижение в социальных сетях для роста узнаваемости, вовлечённости и продаж.</p></div>
+          <div class="services-visual-space" aria-hidden="true"></div>
+          <div class="service-cards" id="serviceCards">
+            <article class="service-card"><div class="service-card-icon-wrap"><svg class="service-card-icon preview-service-icon" viewBox="0 0 24 24"><path d="M4 19V5M4 19h17M8 15v-4M13 15V7M18 15V3"/></svg></div><div class="service-card-copy"><span class="service-card-number">01</span><h3>SMM-стратегия</h3><p>Аудит, позиционирование, контент-план и KPI.</p></div></article>
+            <article class="service-card"><div class="service-card-icon-wrap"><svg class="service-card-icon preview-service-icon" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></div><div class="service-card-copy"><span class="service-card-number">02</span><h3>Контент-продакшн</h3><p>Тексты, дизайн, motion и съёмки.</p></div></article>
+            <article class="service-card"><div class="service-card-icon-wrap"><svg class="service-card-icon preview-service-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="m17 17 5 5"/></svg></div><div class="service-card-copy"><span class="service-card-number">03</span><h3>Таргетированная реклама</h3><p>Запуск, тесты, оптимизация и масштабирование.</p></div></article>
+            <article class="service-card"><div class="service-card-icon-wrap"><svg class="service-card-icon preview-service-icon" viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 20v-1.5a4 4 0 0 0-3-3.87M16 2.13a4 4 0 0 1 0 7.75"/></svg></div><div class="service-card-copy"><span class="service-card-number">04</span><h3>Комьюнити-менеджмент</h3><p>Сообщения, комментарии и работа с аудиторией.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-directions" id="content-directions" aria-labelledby="content-direction-heading">
+        <div class="content-direction-title" id="content-direction-heading">Контент-направления</div>
+        <div class="phone-stage" id="phoneStage" role="region" aria-label="Карусель контент-направлений. Зажмите и перетаскивайте влево или вправо." tabindex="0">
+          <div class="phone-track" id="phoneTrack" aria-hidden="true">
+            <div class="phone-slide"><img class="phone-product-image" src="./assets/content-posts.svg" alt="" draggable="false"></div>
+            <div class="phone-slide"><img class="phone-product-image" src="./assets/content-stories.svg" alt="" draggable="false"></div>
+            <div class="phone-slide"><img class="phone-product-image" src="./assets/content-motion.svg" alt="" draggable="false"></div>
+            <div class="phone-slide"><img class="phone-product-image" src="./assets/content-video.svg" alt="" draggable="false"></div>
+          </div>
+          <article class="content-info-card is-visible" id="contentCard" aria-live="polite" aria-atomic="true"><span class="content-card-number" id="contentNumber">01</span><h3 id="contentTitle">Посты и визуалы</h3><p id="contentText">Дизайн публикаций, карусели и визуальные серии, которые формируют узнаваемый стиль бренда и удерживают внимание аудитории.</p><a href="#calculator">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></article>
+        </div>
+        <div class="content-indicators" id="contentIndicators" role="group" aria-label="Выбрать контент-направление"><button class="active" type="button" aria-label="Слайд 1: Посты и визуалы" aria-pressed="true"></button><button type="button" aria-label="Слайд 2: Stories и Reels" aria-pressed="false"></button><button type="button" aria-label="Слайд 3: Motion и анимация" aria-pressed="false"></button><button type="button" aria-label="Слайд 4: Видео и съёмки" aria-pressed="false"></button></div>
+      </section>
+
+      <section class="ai-section" id="ai-production"><div class="ai-inner"><canvas class="network-background" aria-hidden="true"></canvas><h2 class="ai-main-title">AI-продакшн</h2><div class="ai-layout"><div class="ai-menu" id="aiMenu" role="tablist" aria-label="Направления AI-продакшна"></div><div class="ai-content" id="aiContent" role="tabpanel"></div></div></div></section>
+
+      <section class="platforms-section" id="platforms"><canvas class="network-background" aria-hidden="true"></canvas><div class="platforms-inner"><h2>С какими соцсетями работаем</h2><p>Создаём контент, продвигаем и запускаем рекламные кампании на ключевых площадках</p><div class="platform-cards">
+        <a class="platform-card" href="#calculator"><span class="platform-logo instagram">◎</span><strong>Instagram</strong></a>
+        <a class="platform-card" href="#calculator"><span class="platform-logo vk">ᴠκ</span><strong>ВКонтакте</strong></a>
+        <a class="platform-card" href="#calculator"><span class="platform-logo telegram">➤</span><strong>Telegram</strong></a>
+        <a class="platform-card" href="#calculator"><span class="platform-logo youtube">▶</span><strong>YouTube</strong></a>
+        <a class="platform-card" href="#calculator"><span class="platform-logo tiktok">♪</span><strong>TikTok</strong></a>
+      </div></div></section>
+
+      <section class="calculator-section" id="calculator"><div class="calc-orbit calc-orbit-top"></div><div class="calc-orbit calc-orbit-bottom"></div><div class="calculator-layout">
+        <div class="calculator-copy"><h2>Соберите свою<br>систему продвижения</h2><p>Выберите площадки, объём контента и необходимые инструменты. Мы рассчитаем стоимость и состав работ под ваши задачи.</p></div>
+        <div class="calculator-card">
+          <div class="calc-row calc-networks"><h3>Социальные сети</h3><div class="network-options" id="networkOptions">
+            <button type="button" class="network-option selected" data-kind="network" data-value="Instagram" aria-pressed="true"><span class="preview-calc-network-icon" style="color:#d93691">◎</span>Instagram</button>
+            <button type="button" class="network-option" data-kind="network" data-value="ВКонтакте" aria-pressed="false"><span class="preview-calc-network-icon" style="color:#0877e8">ᴠκ</span>ВКонтакте</button>
+            <button type="button" class="network-option" data-kind="network" data-value="Telegram" aria-pressed="false"><span class="preview-calc-network-icon" style="color:#24a6dc">➤</span>Telegram</button>
+            <button type="button" class="network-option" data-kind="network" data-value="YouTube" aria-pressed="false"><span class="preview-calc-network-icon" style="color:#f00">▶</span>YouTube</button>
+            <button type="button" class="network-option" data-kind="network" data-value="TikTok" aria-pressed="false"><span class="preview-calc-network-icon">♪</span>TikTok</button>
+          </div></div>
+          <div class="calc-row"><h3>Количество публикаций<br>в месяц</h3><div class="segmented-options" id="postOptions" role="group" aria-label="Количество публикаций в месяц"><button data-posts="4">4</button><button data-posts="8">8</button><button class="active" data-posts="12" aria-pressed="true">12</button><button data-posts="16">16</button><button data-posts="20">20</button></div></div>
+          <div class="calc-row"><h3>Форматы</h3><div class="choice-options" id="formatOptions" role="group" aria-label="Форматы контента"><button type="button" class="choice-chip selected" data-kind="format" data-value="Посты" aria-pressed="true">Посты</button><button type="button" class="choice-chip selected" data-kind="format" data-value="Карусели" aria-pressed="true">Карусели</button><button type="button" class="choice-chip selected" data-kind="format" data-value="Stories" aria-pressed="true">Stories</button><button type="button" class="choice-chip" data-kind="format" data-value="Reels" aria-pressed="false">Reels</button><button type="button" class="choice-chip" data-kind="format" data-value="Видео" aria-pressed="false">Видео</button></div></div>
+          <div class="calc-row"><h3>Дополнительные<br>услуги</h3><div class="choice-options" id="extraOptions" role="group" aria-label="Дополнительные услуги"><button type="button" class="choice-chip selected" data-kind="extra" data-value="Стратегия" aria-pressed="true">Стратегия</button><button type="button" class="choice-chip" data-kind="extra" data-value="Аналитика" aria-pressed="false">Аналитика</button><button type="button" class="choice-chip" data-kind="extra" data-value="Рекламное продвижение" aria-pressed="false">Рекламное продвижение</button><button type="button" class="choice-chip" data-kind="extra" data-value="AI-анимация" aria-pressed="false">AI-анимация</button></div></div>
+          <div class="calc-total"><div class="estimate-block"><span>Ориентировочная стоимость</span><strong id="estimateValue">от 120 000 ₽ / месяц</strong><small>Предварительная оценка по демонстрационной модели. Итоговую стоимость подтвердит менеджер.</small></div><div class="calc-action"><button class="button button-primary" id="openLead" type="button">Получить подробный расчёт →</button><small>Уточним детали и предложим оптимальный состав работ</small></div></div>
+        </div>
+      </div></section>
+    </main>
+
+    <footer class="site-footer" id="footer"><canvas class="network-background" aria-hidden="true"></canvas><div class="footer-inner"><div class="footer-contact"><h2>НАПИСАТЬ НАМ<br><a href="mailto:support@agatech.ru">SUPPORT@AGATECH.RU</a></h2><div class="footer-socials"><a href="#" aria-label="ВКонтакте">ᴠκ</a><a href="#" aria-label="Telegram">➤</a><a href="#" class="max-social-mark" aria-label="MAX">M</a></div><a href="#" class="organization-button">КАРТОЧКА ОРГАНИЗАЦИИ</a></div><div class="footer-columns"><nav class="footer-column"><a href="/about">О нас</a><a href="/cases">Кейсы</a><a href="#services">Услуги</a><a href="/blog">Блог</a><a href="/contacts">Контакты</a></nav><nav class="footer-column"><a href="#">Наш промо сайт</a><a href="#">Мы в Сахалине</a><a href="#">Комплексные решения</a><a href="#">Старая версия сайта</a></nav><div class="footer-column footer-addresses"><p><strong>Ульяновск</strong><span>ул. Ленина, д. 89, 4 этаж<br>432017</span></p><p><strong>Москва</strong><span>Москва-сити, башня Москва, оф. 413<br>123317</span></p><p><strong>Южно-Сахалинск</strong><span>ул. Милицейская, 11-а 6,<br>930207</span></p></div></div><div class="footer-bottom"><span>© AGATECH 2009 - 2026</span><a href="#">Политика обработки персональных данных</a><span>Все права защищены. 2026 г</span></div></div></footer>
+  </div>
+
+  <div class="modal-backdrop" id="leadBackdrop" style="display:none" role="presentation"><section class="lead-modal" role="dialog" aria-modal="true" aria-labelledby="leadTitle"><button class="modal-close" id="closeLead" type="button" aria-label="Закрыть">✕</button><h2 id="leadTitle">Получить подробный расчёт</h2><p class="modal-intro">Оставьте контакты — мы уточним задачи и подготовим предложение.</p><div class="modal-summary"><span>Ваш набор услуг</span><strong id="modalEstimate">от 120 000 ₽ / месяц</strong><small id="modalSummary">Instagram · 12 публикаций / месяц</small></div><form id="leadForm"><label>Имя <b>*</b><input id="leadName" required placeholder="Как к вам обращаться"></label><div class="form-two-cols"><label>Телефон<input id="leadPhone" placeholder="+7 (___) ___-__-__"></label><label>E-mail<input id="leadEmail" type="email" placeholder="name@company.ru"></label></div><label>Название компании<input id="leadCompany" placeholder="Необязательно"></label><label>Комментарий<textarea id="leadComment" rows="3" placeholder="Расскажите о задаче (необязательно)"></textarea></label><label class="consent-row"><input id="leadConsent" type="checkbox"><span>Согласен(на) на обработку персональных данных <b>*</b></span></label><p class="form-error" id="leadError" role="alert" style="display:none"></p><p class="preview-modal-note">В браузерном предпросмотре форма не отправляет заявку. Для проверки API запустите React-проект командой npm run dev.</p><button class="button button-primary modal-submit" type="submit">Отправить заявку →</button></form></section></div>
+
+  <script type="module">
+    let THREE = null;
+    try { THREE = await import('https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.js'); } catch (error) { console.warn('3D preview unavailable without CDN access.', error); }
+
+    const contentSlides = [
+      ['Посты и визуалы','Дизайн публикаций, карусели и визуальные серии, которые формируют узнаваемый стиль бренда и удерживают внимание аудитории.','./assets/content-posts.svg'],
+      ['Stories и Reels','Сценарии, съёмка и монтаж вертикальных видео и Stories — для регулярного контакта, охватов и вовлечения.','./assets/content-stories.svg'],
+      ['Motion и анимация','Анимированная графика, motion-элементы и динамичные обложки, которые выделяют бренд в ленте.','./assets/content-motion.svg'],
+      ['Видео и съёмки','Идея, организация съёмки, монтаж и адаптация роликов под площадки — от коротких форматов до имиджевого видео.','./assets/content-video.svg'],
+    ];
+    let activeSlide = 0;
+    let cardBusy = false;
+    let cardTimer = null;
+    const card = document.getElementById('contentCard');
+    const stage = document.getElementById('phoneStage');
+    const track = document.getElementById('phoneTrack');
+    const indicators = [...document.querySelectorAll('#contentIndicators button')];
+    let dragStart = null;
+    function updateTrack(offset = 0) { track.style.transform = `translate3d(calc(-${activeSlide * 25}% + ${offset}px),0,0)`; }
+    function setSlide(index) {
+      const next = Math.max(0, Math.min(contentSlides.length - 1, index));
+      if (next === activeSlide || cardBusy) return;
+      cardBusy = true;
+      card.classList.remove('is-visible'); card.classList.add('is-hidden');
+      cardTimer = window.setTimeout(() => {
+        activeSlide = next;
+        document.getElementById('contentNumber').textContent = String(next + 1).padStart(2,'0');
+        document.getElementById('contentTitle').textContent = contentSlides[next][0];
+        document.getElementById('contentText').textContent = contentSlides[next][1];
+        indicators.forEach((button,i) => { button.classList.toggle('active',i===next); button.setAttribute('aria-pressed',String(i===next)); });
+        updateTrack(0);
+        card.classList.remove('is-hidden'); card.classList.add('is-visible');
+        cardBusy = false; cardTimer = null;
+      }, 220);
+    }
+    indicators.forEach((button,i)=>button.addEventListener('click',()=>setSlide(i)));
+    stage.addEventListener('pointerdown', e => { if(e.target.closest('a,button') || cardBusy) return; dragStart={id:e.pointerId,x:e.clientX}; stage.setPointerCapture(e.pointerId); stage.classList.add('is-dragging'); });
+    stage.addEventListener('pointermove', e => { if(!dragStart || dragStart.id!==e.pointerId) return; updateTrack(e.clientX-dragStart.x); });
+    stage.addEventListener('pointerup', e => { if(!dragStart || dragStart.id!==e.pointerId) return; const delta=e.clientX-dragStart.x; dragStart=null; stage.classList.remove('is-dragging'); if(Math.abs(delta)>48) setSlide(activeSlide+(delta<0?1:-1)); else updateTrack(0); });
+    stage.addEventListener('pointercancel',()=>{dragStart=null;stage.classList.remove('is-dragging');updateTrack(0)});
+    stage.addEventListener('keydown',e=>{if(e.key==='ArrowRight')setSlide(activeSlide+1);if(e.key==='ArrowLeft')setSlide(activeSlide-1)});
+
+    const aiData = [
+      ['AI-генерация изображений','AI Content Production ↗','Создаём уникальные визуальные концепции, рекламные изображения и графику, которые передают характер бренда и решают задачи коммуникации.',['Рекламные визуалы','Концепт-арт','Предметная генерация','Имиджевые изображения','Визуальные серии','Фирменные персонажи'],[['Разработка визуальной концепции','Стилистика, референсы и визуальное направление'],['Генерация и постобработка','Создание, отбор и доведение изображений до финального качества']]],
+      ['AI-анимация','AI Motion Production ↗','Оживляем статичные изображения и создаём динамичные визуальные материалы для digital-коммуникаций.',['Анимация изображений','Motion-сцены','Анимированные баннеры','Короткие ролики','Динамичные заставки','Визуальные переходы'],[['Подготовка исходного визуала','Анализ материалов и подготовка сцены'],['Генерация движения','Создание анимации, постобработка и финальная сборка']]],
+      ['Визуальные спецэффекты','Visual Effects ↗','Создаём и интегрируем визуальные эффекты, которые усиливают идею, выделяют контент и помогают сформировать узнаваемый образ бренда.',['Генеративные эффекты','Замена фона','Световые эффекты','Композитинг','Ретушь','Сложные композиции'],[['Разработка визуального решения','Подбор стилистики и создание концепции'],['Создание и интеграция эффектов','Финальная обработка и проверка качества']]],
+      ['AI-видеопродакшн','AI Video Production ↗','Создаём рекламные и имиджевые видеоматериалы с использованием AI-инструментов — от визуальной идеи до финального монтажа.',['Рекламные ролики','Продуктовые видео','Видео для соцсетей','AI-сцены','Монтаж','Адаптация форматов'],[['Разработка сценария','Сюжет, визуальная идея и раскадровка'],['Генерация видеосцен','Монтаж, адаптация и финализация']]],
+      ['Адаптация контента','Content Adaptation ↗','Адаптируем готовые материалы под разные социальные сети, форматы и задачи, сохраняя единый визуальный стиль бренда.',['Адаптация размеров','Вертикальные форматы','Серии публикаций','Креативные версии','Локализация','Ресайз и компоновка'],[['Анализ исходных материалов','Проверка форматов и особенностей площадок'],['Адаптация под площадки','Экспорт, проверка и передача готовых материалов']]],
+    ];
+    let activeAi = 0;
+    const aiMenu = document.getElementById('aiMenu'), aiContent = document.getElementById('aiContent');
+    function renderAi(index) {
+      activeAi=index;
+      aiMenu.innerHTML=aiData.map((item,i)=>`<button type="button" role="tab" aria-selected="${i===index}" class="${i===index?'active':''}" data-ai="${i}"><span>${item[0]}</span></button>`).join('');
+      const item=aiData[index];
+      aiContent.innerHTML=`<h3>${item[0]}</h3><a class="ai-subtitle" href="#calculator">${item[1]}</a><p class="ai-description">${item[2]}</p><div class="ai-tags">${item[3].map(t=>`<span>${t}</span>`).join('')}</div><h4>Что входит</h4><div class="ai-items">${item[4].map(v=>`<div class="ai-item"><strong>${v[0]}</strong><span>${v[1]}</span></div>`).join('')}</div>`;
+    }
+    renderAi(0);
+    aiMenu.addEventListener('click',e=>{const btn=e.target.closest('[data-ai]');if(btn)renderAi(Number(btn.dataset.ai))});
+
+    const prices={base:120000,postStep:2500,network:{Instagram:10000,'ВКонтакте':18000,Telegram:16000,YouTube:22000,TikTok:19000},format:{'Посты':6000,'Карусели':8000,'Stories':5000,'Reels':11000,'Видео':15000},extra:{'Стратегия':0,'Аналитика':12000,'Рекламное продвижение':20000,'AI-анимация':16000},strategyRemoval:-18000,minimum:45000};
+    const selected={network:new Set(['Instagram']),format:new Set(['Посты','Карусели','Stories']),extra:new Set(['Стратегия'])};
+    let posts=12;
+    const rub=n=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:0}).format(n);
+    function estimate(){const networkCost=[...selected.network].reduce((s,v)=>s+prices.network[v],0);const formatCost=[...selected.format].reduce((s,v)=>s+prices.format[v],0);const extraCost=[...selected.extra].reduce((s,v)=>s+prices.extra[v],0);const baselineFormats=prices.format.Посты+prices.format.Карусели+prices.format.Stories;const total=prices.base+(posts-12)*prices.postStep+(networkCost-prices.network.Instagram)+(formatCost-baselineFormats)+extraCost+(selected.extra.has('Стратегия')?0:prices.strategyRemoval);return Math.max(prices.minimum,Math.round(total/1000)*1000)}
+    function updateEstimate(){const text=`от ${rub(estimate())} ₽ / месяц`;document.getElementById('estimateValue').textContent=text;document.getElementById('modalEstimate').textContent=text;document.getElementById('modalSummary').textContent=`${[...selected.network].join(', ')||'Площадки не выбраны'} · ${posts} публикаций / месяц`;}
+    document.querySelectorAll('[data-kind]').forEach(btn=>btn.addEventListener('click',()=>{const kind=btn.dataset.kind,value=btn.dataset.value;const set=selected[kind];set.has(value)?set.delete(value):set.add(value);btn.classList.toggle('selected',set.has(value));btn.setAttribute('aria-pressed',String(set.has(value)));updateEstimate()}));
+    document.querySelectorAll('[data-posts]').forEach(btn=>btn.addEventListener('click',()=>{posts=Number(btn.dataset.posts);document.querySelectorAll('[data-posts]').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});updateEstimate()}));
+    updateEstimate();
+
+    const backdrop=document.getElementById('leadBackdrop');
+    document.getElementById('openLead').addEventListener('click',()=>{backdrop.style.display='grid'});
+    document.getElementById('closeLead').addEventListener('click',()=>{backdrop.style.display='none'});
+    backdrop.addEventListener('mousedown',e=>{if(e.target===backdrop)backdrop.style.display='none'});
+    document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();const error=document.getElementById('leadError');error.style.display='block';error.textContent='Предпросмотр не отправляет заявки. Запустите React-проект через npm run dev для проверки API.'});
+    document.getElementById('mobileMenu').addEventListener('click',()=>{const nav=document.getElementById('mainNav');const open=nav.classList.toggle('is-open');document.getElementById('mobileMenu').setAttribute('aria-expanded',String(open));document.getElementById('mobileMenu').textContent=open?'✕':'☰'});
+
+    const header=document.getElementById('siteHeader');let lastY=scrollY;window.addEventListener('scroll',()=>{const y=scrollY;if(y<70||y<lastY-6)header.classList.remove('is-hidden');else if(y>lastY+6)header.classList.add('is-hidden');lastY=y},{passive:true});
+    const cards=document.querySelectorAll('.service-card');const platforms=document.querySelectorAll('.platform-card');const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('preview-visible');entry.target.style.opacity='1';entry.target.style.transform='translateY(0)';observer.unobserve(entry.target)}}),{threshold:.18});cards.forEach((el,i)=>{el.style.opacity='0';el.style.transform='translateY(28px)';el.style.transition=`opacity .65s ease ${i*.12}s,transform .65s ease ${i*.12}s`;observer.observe(el)});platforms.forEach(el=>{el.style.opacity='0';el.style.transform='translateY(22px)';el.style.transition='opacity .6s ease,transform .6s ease';observer.observe(el)});
+
+
+    // Cursor-reactive AGATECH mesh on light sections; animation pauses outside the viewport.
+    function initNetworkCanvas(canvas) {
+      const host=canvas.parentElement, ctx=canvas.getContext('2d'); if(!host||!ctx) return;
+      const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let w=1,h=1,dpr=1,raf=0,visible=false,last=0,time=0;
+      const nodes=[]; const pointer={x:-1000,y:-1000,active:false};
+      function resize(){const r=host.getBoundingClientRect();w=Math.max(1,r.width);h=Math.max(1,r.height);dpr=Math.min(devicePixelRatio||1,1.5);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);nodes.length=0;const count=Math.max(14,Math.min(64,Math.round(w*h/30000)));for(let i=0;i<count;i++){const x=Math.random()*w,y=Math.random()*h;nodes.push({x,y,ox:x,oy:y,p:Math.random()*Math.PI*2,r:1+Math.random()*1.3})}draw(0)}
+      function draw(dt){time+=dt;ctx.clearRect(0,0,w,h);const max=Math.max(105,Math.min(180,w*.105));nodes.forEach(n=>{let tx=n.ox+Math.sin(time*.00042+n.p)*13,ty=n.oy+Math.cos(time*.00034+n.p*1.3)*11;if(pointer.active&&!reduced){const dx=n.x-pointer.x,dy=n.y-pointer.y,d=Math.max(1,Math.hypot(dx,dy)),k=Math.max(0,1-d/230);tx+=dx/d*k*28;ty+=dy/d*k*28}const ease=reduced?1:.018;n.x+=(tx-n.x)*ease;n.y+=(ty-n.y)*ease});for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d>max)continue;const boost=pointer.active?Math.max(0,1-Math.hypot((a.x+b.x)/2-pointer.x,(a.y+b.y)/2-pointer.y)/260)*.12:0;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=`rgba(1,107,255,${((1-d/max)*.15+boost).toFixed(3)})`;ctx.lineWidth=.8;ctx.stroke()}nodes.forEach(n=>{const near=pointer.active?Math.max(0,1-Math.hypot(n.x-pointer.x,n.y-pointer.y)/220):0;ctx.beginPath();ctx.arc(n.x,n.y,n.r+near*1.2,0,Math.PI*2);ctx.fillStyle=`rgba(1,107,255,${.22+near*.48})`;ctx.shadowColor='rgba(1,107,255,.45)';ctx.shadowBlur=near>0.05?10+near*12:0;ctx.fill()});ctx.shadowBlur=0}
+      function animate(now){if(!visible||reduced)return;const dt=last?Math.min(32,now-last):16;last=now;draw(dt);raf=requestAnimationFrame(animate)}
+      function start(){if(visible&&!reduced&&!raf)raf=requestAnimationFrame(animate);if(reduced)draw(0)}function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=0}
+      const io=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visible?start():stop()},{rootMargin:'120px'});io.observe(host);const ro=new ResizeObserver(resize);ro.observe(host);
+      window.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=host.getBoundingClientRect();pointer.x=e.clientX-r.left;pointer.y=e.clientY-r.top;pointer.active=pointer.x>=0&&pointer.x<=w&&pointer.y>=0&&pointer.y<=h},{passive:true});window.addEventListener('blur',()=>{pointer.active=false});resize();
+    }
+    document.querySelectorAll('.network-background').forEach(initNetworkCanvas);
+    const aiReveal=document.querySelector('.ai-inner');
+    if(aiReveal){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){aiReveal.classList.add('is-revealed');revealObserver.disconnect()}}),{threshold:.12});revealObserver.observe(aiReveal)}
+
+    // Lightweight Three.js orbit preview. The full React build uses the supplied GLB model.
+    let scrollP=0;function onScroll(){const heroEl=document.getElementById('top');const heroRect=heroEl.getBoundingClientRect();const heroTop=window.scrollY+heroRect.top;const servicesEnd=heroTop+heroEl.offsetHeight+document.getElementById('services').offsetHeight;const p=Math.max(0,Math.min(1,(window.scrollY-heroTop)/(servicesEnd-heroTop)));scrollP=p;const content=document.getElementById('content-directions').getBoundingClientRect();const hideStart=content.top+window.scrollY-window.innerHeight;const fade=Math.max(0,Math.min(1,(window.scrollY-hideStart)/(window.innerHeight*.65)));document.getElementById('orbitalFixed').style.opacity=String(1-fade);document.getElementById('orbitalFixed').style.transform=`translate(${p* -130}px,${p*130}px) scale(${1+p*.06-fade*.08})`;if(window.matchMedia('(min-width:901px)').matches){const ai=document.getElementById('ai-production');const aiTop=window.scrollY+ai.getBoundingClientRect().top;const distance=Math.max(1,ai.offsetHeight-window.innerHeight);const progress=Math.max(0,Math.min(.999,(window.scrollY-aiTop)/distance));const next=Math.min(4,Math.floor(progress*5));if(next!==activeAi)renderAi(next)}}window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+    if (THREE) {
+      const container=document.getElementById('orbCanvas');
+      const scene=new THREE.Scene();
+      const camera=new THREE.PerspectiveCamera(36,1,.1,100);camera.position.set(0,0,7.7);
+      const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setClearColor(0x000000,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;container.appendChild(renderer.domElement);
+      const group=new THREE.Group();scene.add(group);
+      const ringMat=new THREE.MeshPhysicalMaterial({color:'#d9f1ff',metalness:.025,roughness:.035,transmission:.9,thickness:2.8,ior:1.46,clearcoat:1,clearcoatRoughness:.015,envMapIntensity:2.2,side:THREE.DoubleSide});
+      const ring=new THREE.Mesh(new THREE.TorusGeometry(1.68,.305,64,256),ringMat);ring.scale.set(1.18,.88,1);ring.rotation.set(.85,.45,.12);group.add(ring);
+      const rim=new THREE.Mesh(new THREE.TorusGeometry(1.68,.075,40,256),new THREE.MeshPhysicalMaterial({color:'#9bcfff',metalness:.28,roughness:.08,clearcoat:1,emissive:'#244bff',emissiveIntensity:.07,side:THREE.DoubleSide}));rim.scale.set(1.18,.88,1);rim.rotation.copy(ring.rotation);rim.rotateZ(.035);group.add(rim);
+      const sphereGroup=new THREE.Group();
+      const sphere=new THREE.Mesh(new THREE.SphereGeometry(.47,96,96),new THREE.MeshPhysicalMaterial({color:'#005dff',metalness:.12,roughness:.105,transmission:.055,thickness:1.35,ior:1.48,clearcoat:1,clearcoatRoughness:.018,emissive:'#004dff',emissiveIntensity:.68}));sphereGroup.add(sphere);
+      const sphereShell=new THREE.Mesh(new THREE.SphereGeometry(.505,96,96),new THREE.MeshPhysicalMaterial({color:'#83c8ff',metalness:.015,roughness:.025,transmission:.72,thickness:.72,ior:1.43,clearcoat:1,clearcoatRoughness:.012,envMapIntensity:2.8,transparent:true,opacity:.78,side:THREE.DoubleSide}));sphereShell.renderOrder=4;sphereGroup.add(sphereShell);group.add(sphereGroup);
+      const orbitPts=[];for(let i=0;i<80;i++){const a=i/80*Math.PI*2;orbitPts.push(new THREE.Vector3(Math.cos(a)*2.25,Math.sin(a)*.88,Math.sin(a*2)*.08))}const dotGeo=new THREE.BufferGeometry().setFromPoints(orbitPts);const dots=new THREE.Points(dotGeo,new THREE.PointsMaterial({color:'#72b9ff',size:.025,transparent:true,opacity:.85}));group.add(dots);
+      scene.add(new THREE.AmbientLight(0xffffff,1.8));const key=new THREE.DirectionalLight(0xffffff,3.3);key.position.set(4,5,6);scene.add(key);const blue=new THREE.PointLight('#087aff',3.2);blue.position.set(-3,-1,4);scene.add(blue);const violet=new THREE.PointLight('#9b73ff',2);violet.position.set(2,3,-2);scene.add(violet);
+      function resize(){const w=container.clientWidth||1,h=container.clientHeight||1;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}new ResizeObserver(resize).observe(container);resize();
+      const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();group.rotation.y=t*.12;group.rotation.x=.22+scrollP*.25+Math.sin(t*.2)*.025;group.position.y=Math.sin(t*.6)*.025;sphereGroup.rotation.y=t*.16;renderer.render(scene,camera)}animate();
+    }
+  </script>
+</body>
+</html>

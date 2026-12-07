@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" fill="none">
+  <defs>
+    <linearGradient id="motionRibbon" x1="190" y1="600" x2="1030" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#096AFF"/><stop offset=".35" stop-color="#53C9FF"/><stop offset=".72" stop-color="#A4A0FF"/><stop offset="1" stop-color="#774DFF"/></linearGradient>
+    <linearGradient id="motionEdge" x1="300" y1="300" x2="960" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".48" stop-color="#9BE4FF" stop-opacity=".72"/><stop offset="1" stop-color="#B5A2FF" stop-opacity=".92"/></linearGradient>
+    <radialGradient id="motionBall" cx="0" cy="0" r="1" gradientTransform="matrix(90 100 -100 90 0 0)" gradientUnits="userSpaceOnUse"><stop stop-color="#E4FBFF"/><stop offset=".35" stop-color="#27A0FF"/><stop offset=".75" stop-color="#2558E8"/><stop offset="1" stop-color="#8248FF"/></radialGradient>
+    <filter id="motionShadow" x="0" y="0" width="1200" height="820" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="20"/><feOffset dy="22"/><feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.1 0 0 0 0 0.36 0 0 0 .3 0"/><feBlend in2="SourceGraphic" result="shadow"/><feComposite in="SourceGraphic" in2="shadow" operator="over"/></filter>
+    <filter id="motionGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="590" cy="695" rx="420" ry="38" fill="#062D92" opacity=".18" filter="url(#motionGlow)"/>
+  <path d="M90 490C220 390 260 220 410 220S625 470 770 420 990 200 1110 250" stroke="#83CFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 20" opacity=".65"/>
+  <path d="M105 580C255 465 335 330 475 345S685 570 820 525 1010 350 1120 400" stroke="#B4A7FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 17" opacity=".6"/>
+  <g filter="url(#motionShadow)">
+    <path d="M170 505C305 165 490 170 585 360S785 645 935 420 1000 185 1080 190" stroke="url(#motionRibbon)" stroke-width="118" stroke-linecap="round" opacity=".86"/>
+    <path d="M170 505C305 165 490 170 585 360S785 645 935 420 1000 185 1080 190" stroke="url(#motionEdge)" stroke-width="10" stroke-linecap="round" opacity=".95"/>
+    <path d="M190 510C325 210 475 220 565 390S785 610 930 425 1010 220 1080 220" stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".24"/>
+  </g>
+  <path d="M220 650C380 560 520 580 650 640" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <path d="M300 690C470 620 580 655 720 695" stroke="#7FCFFF" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+  <circle cx="360" cy="230" r="70" fill="url(#motionBall)" stroke="#D6F4FF" stroke-width="5"/>
+  <circle cx="345" cy="205" r="19" fill="#fff" fill-opacity=".48"/>
+  <circle cx="810" cy="180" r="42" fill="url(#motionBall)" stroke="#E5F8FF" stroke-width="4"/>
+  <circle cx="965" cy="590" r="25" fill="#8B5CFF" stroke="#E5F8FF" stroke-width="5"/>
+  <circle cx="190" cy="360" r="15" fill="#39B5FF" stroke="#E5F8FF" stroke-width="4"/>
+  <circle cx="1065" cy="510" r="12" fill="#A48BFF" stroke="#E5F8FF" stroke-width="4"/>
+</svg>
